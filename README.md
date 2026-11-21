@@ -153,4 +153,6 @@ Our project adheres to the MVC (Model-View-Controller) pattern, fortified with m
 
 - [Ishan Singh]
 
+
+
 Dive into the world of books and seamless library management with our system. Happy reading! 📚📖📚
